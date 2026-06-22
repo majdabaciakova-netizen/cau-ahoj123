@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Love Tester</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Love Tester</h1>
+    <div class="card">
+      <div class="result" id="result">
+        <p>Zadej dvě jména a uvidíš, jestli je mezi nimi šance na lásku.</p>
+      </div>
+      <div class="heart" id="heart">
+        <div class="half half-left"></div>
+        <div class="half half-right"></div>
+      </div>
+      <form id="loveForm">
+        <label for="name1">Jméno 1</label>
+        <input id="name1" type="text" placeholder="Zadej první jméno" required />
+
+        <label for="name2">Jméno 2</label>
+        <input id="name2" type="text" placeholder="Zadej druhé jméno" required />
+
+        <button type="submit">Zkontrolovat lásku</button>
+      </form>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
